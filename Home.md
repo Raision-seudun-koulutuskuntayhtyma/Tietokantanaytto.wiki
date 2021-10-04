@@ -17,5 +17,5 @@ AKalma | Käyttäjä
 Liitä  CKeckelberg Admins-ryhmään ja AKalma DBUsers-ryhmään. Anna pääkäyttöoikeudet Admins-roolille koko tietokantaan.
 
 5. Luo indeksi `henkilokunta`-taulun `sukunimi`-sarakkeeseen
-6. Selvitä, mikä vaikutus indeksillä on taulusta yyy-sarakkeen perusteella tehtyihin kyselyihin. Dokumentoi testitulokset ilman indeksiä ja indeksin kanssa.  
+6. Selvitä, mikä vaikutus indeksillä on taulusta `sukunimi`-sarakkeen perusteella tehtyihin kyselyihin. Dokumentoi testitulokset ilman indeksiä ja indeksin kanssa.  kerro myös, millä tavalla testasit indeksin toiminnan.
 
